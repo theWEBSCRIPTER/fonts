@@ -1,5 +1,5 @@
 {
-  "total": 9,
+  "total": 17,
   "latin": [
     {
       "id": "latin-arial",
@@ -39,6 +39,45 @@
       "format": "ttf",
       "path": "fonts/latin/Futura Md BT Medium.ttf",
       "fileSizeKB": 42.27
+    },
+    {
+      "id": "latin-impact",
+      "name": "Impact",
+      "family": "Impact",
+      "subfamily": "Regular",
+      "postscriptName": "Impact",
+      "weight": 400,
+      "style": "normal",
+      "direction": "ltr",
+      "format": "ttf",
+      "path": "fonts/latin/Impact.ttf",
+      "fileSizeKB": 132.89
+    },
+    {
+      "id": "latin-inter-regular",
+      "name": "Inter Regular",
+      "family": "Inter",
+      "subfamily": "Regular",
+      "postscriptName": "Inter-Regular",
+      "weight": 400,
+      "style": "normal",
+      "direction": "ltr",
+      "format": "ttf",
+      "path": "fonts/latin/Inter Regular.ttf",
+      "fileSizeKB": 250.69
+    },
+    {
+      "id": "latin-times-new-roman",
+      "name": "Times New Roman",
+      "family": "Times New Roman",
+      "subfamily": "Regular",
+      "postscriptName": "TimesNewRomanPSMT",
+      "weight": 400,
+      "style": "normal",
+      "direction": "ltr",
+      "format": "ttf",
+      "path": "fonts/latin/Times New Roman.ttf",
+      "fileSizeKB": 81.31
     }
   ],
   "urdu": [
@@ -56,6 +95,19 @@
       "fileSizeKB": 773.8
     },
     {
+      "id": "urdu-aasar",
+      "name": "Aasar Unicode",
+      "family": "Aasar Unicode",
+      "subfamily": "Aasar Unicode",
+      "postscriptName": "Aasar Unicode",
+      "weight": 400,
+      "style": "normal",
+      "direction": "rtl",
+      "format": "ttf",
+      "path": "fonts/urdu/Aasar.ttf",
+      "fileSizeKB": 125.05
+    },
+    {
       "id": "urdu-bombay-black",
       "name": "Bombay Black Unicode",
       "family": "Bombay Black Unicode",
@@ -67,6 +119,19 @@
       "format": "ttf",
       "path": "fonts/urdu/Bombay Black.ttf",
       "fileSizeKB": 122.39
+    },
+    {
+      "id": "urdu-faiz-lahori-nastaleeq",
+      "name": "Faiz Lahori Nastaleeq",
+      "family": "Faiz Lahori Nastaleeq",
+      "subfamily": "Regular",
+      "postscriptName": "FaizLahoriNastaleeq",
+      "weight": 400,
+      "style": "normal",
+      "direction": "rtl",
+      "format": "ttf",
+      "path": "fonts/urdu/Faiz Lahori Nastaleeq.ttf",
+      "fileSizeKB": 37736.67
     },
     {
       "id": "urdu-gulzar",
@@ -82,6 +147,19 @@
       "fileSizeKB": 940.91
     },
     {
+      "id": "urdu-jameel-noori-nastaleeq-kasheeda",
+      "name": "Jameel Noori Nastaleeq Kasheeda",
+      "family": "Jameel Noori Nastaleeq",
+      "subfamily": "Kasheeda",
+      "postscriptName": "Jameel Noori Nastaleeq Kasheeda",
+      "weight": 400,
+      "style": "normal",
+      "direction": "rtl",
+      "format": "ttf",
+      "path": "fonts/urdu/Jameel Noori Nastaleeq Kasheeda.ttf",
+      "fileSizeKB": 9872.68
+    },
+    {
       "id": "urdu-jameel-noori-nastaleeq",
       "name": "Jameel Noori Nastaleeq",
       "family": "Jameel Noori Nastaleeq",
@@ -93,6 +171,32 @@
       "format": "ttf",
       "path": "fonts/urdu/Jameel Noori Nastaleeq.ttf",
       "fileSizeKB": 13532.49
+    },
+    {
+      "id": "urdu-sultan-medium",
+      "name": "Sultan Medium",
+      "family": "Sultan Medium",
+      "subfamily": "Sultan Medium",
+      "postscriptName": "Sultan Medium",
+      "weight": 400,
+      "style": "normal",
+      "direction": "rtl",
+      "format": "ttf",
+      "path": "fonts/urdu/Sultan Medium.ttf",
+      "fileSizeKB": 46.04
+    },
+    {
+      "id": "urdu-sulus-unicode",
+      "name": "Sulus Unicode",
+      "family": "Sulus Unicode",
+      "subfamily": "Regular",
+      "postscriptName": "SulusUnicode",
+      "weight": 400,
+      "style": "normal",
+      "direction": "rtl",
+      "format": "ttf",
+      "path": "fonts/urdu/Sulus Unicode.ttf",
+      "fileSizeKB": 121.93
     },
     {
       "id": "urdu-trad-arabic-bold",
