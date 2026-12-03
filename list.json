@@ -1,5 +1,5 @@
 {
-  "total": 17,
+  "total": 18,
   "latin": [
     {
       "id": "latin-arial",
@@ -12,7 +12,7 @@
       "direction": "ltr",
       "format": "woff2",
       "path": "fonts/latin/ARIAL.woff2",
-      "fileSizeKB": 114.37
+      "fileSizeKB": 114.41
     },
     {
       "id": "latin-futura-md-bt-bold",
@@ -25,7 +25,7 @@
       "direction": "ltr",
       "format": "woff2",
       "path": "fonts/latin/Futura Md BT Bold.woff2",
-      "fileSizeKB": 19.72
+      "fileSizeKB": 19.68
     },
     {
       "id": "latin-futura-md-bt-medium",
@@ -51,7 +51,7 @@
       "direction": "ltr",
       "format": "woff2",
       "path": "fonts/latin/Impact.woff2",
-      "fileSizeKB": 57.12
+      "fileSizeKB": 57.03
     },
     {
       "id": "latin-inter-regular",
@@ -64,7 +64,7 @@
       "direction": "ltr",
       "format": "woff2",
       "path": "fonts/latin/Inter Regular.woff2",
-      "fileSizeKB": 87.0
+      "fileSizeKB": 86.96
     },
     {
       "id": "latin-times-new-roman",
@@ -92,7 +92,7 @@
       "direction": "rtl",
       "format": "woff2",
       "path": "fonts/urdu/1 MUHAMMADI QURANIC.woff2",
-      "fileSizeKB": 215.08
+      "fileSizeKB": 215.38
     },
     {
       "id": "urdu-aasar",
@@ -105,7 +105,20 @@
       "direction": "rtl",
       "format": "woff2",
       "path": "fonts/urdu/Aasar.woff2",
-      "fileSizeKB": 52.27
+      "fileSizeKB": 52.3
+    },
+    {
+      "id": "urdu-batool",
+      "name": "Batool Unicode",
+      "family": "Batool Unicode",
+      "subfamily": "Batool Unicode",
+      "postscriptName": "Batool Unicode",
+      "weight": 400,
+      "style": "normal",
+      "direction": "rtl",
+      "format": "woff2",
+      "path": "fonts/urdu/Batool.woff2",
+      "fileSizeKB": 51.86
     },
     {
       "id": "urdu-bombay-black",
@@ -131,7 +144,7 @@
       "direction": "rtl",
       "format": "woff2",
       "path": "fonts/urdu/Faiz Lahori Nastaleeq.woff2",
-      "fileSizeKB": 16929.7
+      "fileSizeKB": 16929.66
     },
     {
       "id": "urdu-gulzar",
@@ -144,7 +157,7 @@
       "direction": "rtl",
       "format": "woff2",
       "path": "fonts/urdu/Gulzar.woff2",
-      "fileSizeKB": 231.14
+      "fileSizeKB": 231.34
     },
     {
       "id": "urdu-jameel-noori-nastaleeq-kasheeda",
@@ -157,7 +170,7 @@
       "direction": "rtl",
       "format": "woff2",
       "path": "fonts/urdu/Jameel Noori Nastaleeq Kasheeda.woff2",
-      "fileSizeKB": 3418.96
+      "fileSizeKB": 3419.04
     },
     {
       "id": "urdu-jameel-noori-nastaleeq",
@@ -170,7 +183,7 @@
       "direction": "rtl",
       "format": "woff2",
       "path": "fonts/urdu/Jameel Noori Nastaleeq.woff2",
-      "fileSizeKB": 6728.7
+      "fileSizeKB": 6729.19
     },
     {
       "id": "urdu-sultan-medium",
@@ -196,7 +209,7 @@
       "direction": "rtl",
       "format": "woff2",
       "path": "fonts/urdu/Sulus Unicode.woff2",
-      "fileSizeKB": 53.53
+      "fileSizeKB": 53.51
     },
     {
       "id": "urdu-trad-arabic-bold",
@@ -209,7 +222,7 @@
       "direction": "rtl",
       "format": "woff2",
       "path": "fonts/urdu/Trad Arabic Bold.woff2",
-      "fileSizeKB": 52.13
+      "fileSizeKB": 52.25
     },
     {
       "id": "urdu-unwan",
@@ -222,7 +235,7 @@
       "direction": "rtl",
       "format": "woff2",
       "path": "fonts/urdu/Unwan.woff2",
-      "fileSizeKB": 50.73
+      "fileSizeKB": 50.68
     }
   ]
 }
