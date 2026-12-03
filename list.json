@@ -1,8 +1,8 @@
 {
   "total": 17,
-  "latin": [
+  "fonts": [
     {
-      "id": "latin-arial",
+      "id": "fonts-arial",
       "name": "Arial",
       "family": "Arial",
       "subfamily": "Regular",
@@ -15,7 +15,7 @@
       "fileSizeKB": 114.37
     },
     {
-      "id": "latin-futura-md-bt-bold",
+      "id": "fonts-futura-md-bt-bold",
       "name": "Futura Md BT Bold",
       "family": "Futura Md BT",
       "subfamily": "Bold",
@@ -28,7 +28,7 @@
       "fileSizeKB": 19.72
     },
     {
-      "id": "latin-futura-md-bt-medium",
+      "id": "fonts-futura-md-bt-medium",
       "name": "Futura Md BT Medium",
       "family": "Futura Md BT",
       "subfamily": "Medium",
@@ -41,7 +41,7 @@
       "fileSizeKB": 19.48
     },
     {
-      "id": "latin-impact",
+      "id": "fonts-impact",
       "name": "Impact",
       "family": "Impact",
       "subfamily": "Regular",
@@ -54,7 +54,7 @@
       "fileSizeKB": 57.12
     },
     {
-      "id": "latin-inter-regular",
+      "id": "fonts-inter-regular",
       "name": "Inter Regular",
       "family": "Inter",
       "subfamily": "Regular",
@@ -67,7 +67,7 @@
       "fileSizeKB": 87.0
     },
     {
-      "id": "latin-times-new-roman",
+      "id": "fonts-times-new-roman",
       "name": "Times New Roman",
       "family": "Times New Roman",
       "subfamily": "Regular",
@@ -78,148 +78,146 @@
       "format": "ttf",
       "path": "fonts/latin/Times New Roman.ttf",
       "fileSizeKB": 81.31
-    }
-  ],
-  "urdu": [
+    },
     {
-      "id": "urdu-1-muhammadi-quranic",
+      "id": "fonts-1-muhammadi-quranic",
       "name": "1 MUHAMMADI QURANIC",
       "family": "1 MUHAMMADI QURANIC",
       "subfamily": "Regular",
       "postscriptName": "1 MUHAMMADIQURANIC",
       "weight": 400,
       "style": "normal",
-      "direction": "rtl",
+      "direction": "ltr",
       "format": "woff2",
       "path": "fonts/urdu/1 MUHAMMADI QURANIC.woff2",
       "fileSizeKB": 215.08
     },
     {
-      "id": "urdu-aasar",
+      "id": "fonts-aasar",
       "name": "Aasar Unicode",
       "family": "Aasar Unicode",
       "subfamily": "Aasar Unicode",
       "postscriptName": "Aasar Unicode",
       "weight": 400,
       "style": "normal",
-      "direction": "rtl",
+      "direction": "ltr",
       "format": "woff2",
       "path": "fonts/urdu/Aasar.woff2",
       "fileSizeKB": 52.27
     },
     {
-      "id": "urdu-bombay-black",
+      "id": "fonts-bombay-black",
       "name": "Bombay Black Unicode",
       "family": "Bombay Black Unicode",
       "subfamily": "Bombay Black Unicode",
       "postscriptName": "Bombay Black Unicode",
       "weight": 400,
       "style": "normal",
-      "direction": "rtl",
+      "direction": "ltr",
       "format": "woff2",
       "path": "fonts/urdu/Bombay Black.woff2",
       "fileSizeKB": 51.25
     },
     {
-      "id": "urdu-faiz-lahori-nastaleeq",
+      "id": "fonts-faiz-lahori-nastaleeq",
       "name": "Faiz Lahori Nastaleeq",
       "family": "Faiz Lahori Nastaleeq",
       "subfamily": "Regular",
       "postscriptName": "FaizLahoriNastaleeq",
       "weight": 400,
       "style": "normal",
-      "direction": "rtl",
+      "direction": "ltr",
       "format": "woff2",
       "path": "fonts/urdu/Faiz Lahori Nastaleeq.woff2",
       "fileSizeKB": 16929.7
     },
     {
-      "id": "urdu-gulzar",
+      "id": "fonts-gulzar",
       "name": "Gulzar Regular",
       "family": "Gulzar",
       "subfamily": "Regular",
       "postscriptName": "Gulzar-Regular",
       "weight": 400,
       "style": "normal",
-      "direction": "rtl",
+      "direction": "ltr",
       "format": "woff2",
       "path": "fonts/urdu/Gulzar.woff2",
       "fileSizeKB": 231.14
     },
     {
-      "id": "urdu-jameel-noori-nastaleeq-kasheeda",
+      "id": "fonts-jameel-noori-nastaleeq-kasheeda",
       "name": "Jameel Noori Nastaleeq Kasheeda",
       "family": "Jameel Noori Nastaleeq",
       "subfamily": "Kasheeda",
       "postscriptName": "Jameel Noori Nastaleeq Kasheeda",
       "weight": 400,
       "style": "normal",
-      "direction": "rtl",
+      "direction": "ltr",
       "format": "woff2",
       "path": "fonts/urdu/Jameel Noori Nastaleeq Kasheeda.woff2",
       "fileSizeKB": 3418.96
     },
     {
-      "id": "urdu-jameel-noori-nastaleeq",
+      "id": "fonts-jameel-noori-nastaleeq",
       "name": "Jameel Noori Nastaleeq",
       "family": "Jameel Noori Nastaleeq",
       "subfamily": "Regular",
       "postscriptName": "Jameel Noori Nastaleeq",
       "weight": 400,
       "style": "normal",
-      "direction": "rtl",
+      "direction": "ltr",
       "format": "woff2",
       "path": "fonts/urdu/Jameel Noori Nastaleeq.woff2",
       "fileSizeKB": 6728.7
     },
     {
-      "id": "urdu-sultan-medium",
+      "id": "fonts-sultan-medium",
       "name": "Sultan Medium",
       "family": "Sultan Medium",
       "subfamily": "Sultan Medium",
       "postscriptName": "Sultan Medium",
       "weight": 400,
       "style": "normal",
-      "direction": "rtl",
+      "direction": "ltr",
       "format": "woff2",
       "path": "fonts/urdu/Sultan Medium.woff2",
       "fileSizeKB": 16.95
     },
     {
-      "id": "urdu-sulus-unicode",
+      "id": "fonts-sulus-unicode",
       "name": "Sulus Unicode",
       "family": "Sulus Unicode",
       "subfamily": "Regular",
       "postscriptName": "SulusUnicode",
       "weight": 400,
       "style": "normal",
-      "direction": "rtl",
+      "direction": "ltr",
       "format": "woff2",
       "path": "fonts/urdu/Sulus Unicode.woff2",
       "fileSizeKB": 53.53
     },
     {
-      "id": "urdu-trad-arabic-bold",
+      "id": "fonts-trad-arabic-bold",
       "name": "Trad Arabic Bold Unicode",
       "family": "Trad Arabic Bold Unicode",
       "subfamily": "Trad Arabic Bold Unicode",
       "postscriptName": "Trad Arabic Bold Unicode",
       "weight": 400,
       "style": "normal",
-      "direction": "rtl",
+      "direction": "ltr",
       "format": "woff2",
       "path": "fonts/urdu/Trad Arabic Bold.woff2",
       "fileSizeKB": 52.13
     },
     {
-      "id": "urdu-unwan",
+      "id": "fonts-unwan",
       "name": "Unwan Unicode",
       "family": "Unwan Unicode",
       "subfamily": "Unwan Unicode",
       "postscriptName": "Unwan Unicode",
       "weight": 400,
       "style": "normal",
-      "direction": "rtl",
+      "direction": "ltr",
       "format": "woff2",
       "path": "fonts/urdu/Unwan.woff2",
       "fileSizeKB": 50.73
